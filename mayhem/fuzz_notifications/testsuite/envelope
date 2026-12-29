@@ -1,0 +1,1 @@
+{"events":[{"id":"a","timestamp":"2024-01-01T00:00:00Z","action":"pull","target":{"repository":"x/y","tag":"v1"},"request":{},"actor":{"name":"bob"},"source":{}},{"id":"b","action":"delete","target":{"digest":"sha256:22"},"request":{},"actor":{},"source":{}}]}

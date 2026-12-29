@@ -1,0 +1,14 @@
+version: 0.1
+storage:
+  inmemory: {}
+http:
+  addr: :5000
+notifications:
+  endpoints:
+    - name: a
+      url: http://x/
+      timeout: 500ms
+      threshold: 5
+      backoff: 1s
+redis:
+  addrs: [localhost:6379]

@@ -1,0 +1,1 @@
+{"iss":"issuer","aud":"service","sub":"u","exp":4102444800,"nbf":0,"iat":0,"jti":"x","access":[{"type":"repository","name":"foo/bar","actions":["pull","push"]}]}

@@ -1,0 +1,1 @@
+{"iss":"issuer","aud":["service"],"exp":4102444800,"access":[{"type":"repository","class":"image","name":"foo/bar","actions":["*"]}]}

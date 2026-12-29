@@ -1,0 +1,2 @@
+Basic realm="x"
+Bearer realm="https://a/t",error="invalid_token"

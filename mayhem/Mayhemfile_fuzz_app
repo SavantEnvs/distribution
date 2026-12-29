@@ -1,0 +1,9 @@
+project: savantenvs/distribution
+target: fuzz_app
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_app/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_app
+    libfuzzer: true
+    timeout: 10
